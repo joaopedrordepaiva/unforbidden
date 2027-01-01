@@ -1,0 +1,695 @@
+Datadog/Synthetics
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 DatadogSynthetics
+DynatraceSynthetic/1.281.45
+Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 RuxitSynthetic/1.0 v1180896077 t81618
+solarwinds/1.0
+SolarWindsTransactionBot/1.0
+Mozilla/5.0 (compatible; PRTG Network Monitor (www.paessler.com); Windows)
+Mozilla/5.0 (compatible; PRTG CloudBot/1.0; +https://www.paessler.com)
+Pingdom.com_bot_version_1.4_(http://www.pingdom.com/)
+PingdomTMS
+netdata/go.d.plugin
+check_http/v2.0.3 (nagios-plugins 2.0.3)
+check_http/v2.4.9
+Uptime-Kuma/1.23.13
+Uptime-Kuma/1.23.15
+CloudWatchSynthetics/arn:aws:synthetics
+GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)
+Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.0; AppInsights)
+cf-qualys-scanner
+Nessus SOAP
+Mozilla/5.0 (compatible; Nessus
+Mozilla/5.0 (compatible; Nexpose
+Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.21 (KHTML, like Gecko) Chrome/41.0.2228.0 Safari/537.21 Acunetix
+UptimeRobot/2.0 (http://www.uptimerobot.com/)
+StatusCake_Pagespeed_Indexer
+Mozilla/5.0+(compatible; UptimeRobot/2.0; http://www.uptimerobot.com/)
+Elastic-Heartbeat
+Grafana k6/0.49.0 (https://k6.io/)
+k6/0.49.0 (https://k6.io/)
+Gatling/3.9.5
+PostmanRuntime/7.36.0
+insomnia/8.6.0
+Chrome-Lighthouse
+Mozilla/5.0 (compatible; GTmetrix https://gtmetrix.com/)
+check_curl
+Monit/5.33.0
+kube-probe/1.28
+ELB-HealthChecker/2.0
+Amazon-Route53-Health-Check-Service
+Azure Traffic Manager Endpoint Monitor
+Edge Health Probe
+GoogleHC/1.0
+Cloudflare-Healthchecks/1.0
+CensysInspect/1.1
+Prometheus/2.48.0
+Blackbox Exporter/0.24.0
+Alertmanager/0.26.0
+Grafana/10.2.0
+Vector/0.34.0
+Telegraf/1.28.0
+kube-probe/1.29
+kube-probe/1.30
+kubelet/v1.28.0 (linux/amd64) kubernetes
+kubectl/v1.28.0 (linux/amd64) kubernetes/
+Envoy/HC
+ELB-HealthChecker/1.0
+Load Balancer Agent
+AlwaysOn
+ReadyForRequest
+Cloudflare-Traffic-Manager/1.0
+Mozilla/4.0 (compatible; Catchpoint)
+Mozilla/5.0 (X11; Linux x86_64; Catchpoint) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.4 (KHTML, like Gecko) Chrome/98 Safari/537.4 (StatusCake)
+site24x7
+Mozilla/5.0 (Windows NT 6.1; WOW64; rv:45.0.247) Gecko/20100101 Firefox/83.0 Site24x7
+Mozilla/5.0 (compatible; Detectify) +https://detectify.com/bot/{token}
+Mozilla/5.0 (compatible; Detectify; api-scanning)
+Mozilla/5.0 (compatible; Detectify; stateless-http-tests; {token})
+Google-Cloud-Tasks
+PTST/
+Google-Cloud-Scheduler
+check_http/v2.2 (monitoring-plugins 2.2)
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.7632.6 Safari/537.36 (Checkly, https://www.checklyhq.com)
+FreshpingBot/1.0 (+https://freshping.io/)
+Hello from Palo Alto Networks, find out more about our scans in
+Xpanse, a Palo Alto Networks company, indexes customer network perimeters
+Amazon CloudFront
+Elastic-Heartbeat/
+DigitalOceanUptimeBot
+Shodan/1.0
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Shodan/1.0; +https://www.shodan.io) Chrome/90.0.4879.24 Safari/537.36
+Netsparker
+Fastly-cache-check
+Elastic/Synthetics
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/121.0.6167.57 Safari/537.36 Elastic/Synthetics
+kube-probe/1.24 grpc-go/1.40.0
+Vercelbot (+https://vercel.com)
+vercel-screenshot/1.0
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/120.0.6099.109 Safari/537.36
+Better Stack Better Uptime Bot Mozilla/5.0
+Go-http-client/1.1
+Go-http-client/2.0
+Zabbix
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_3) AppleWebKit/601.4.4 (KHTML, like Gecko) Version/9.0.3 Safari/601.4.4
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.90 Safari/537.36
+Apache-HttpClient
+Apache-HttpClient/4.5.13 (Java/11.0.20)
+python-requests/2.31.0
+python-urllib3
+Python-urllib/3.11
+aiohttp
+curl/8.4.0
+Wget/1.21.4
+okhttp/4.12.0
+axios/1.6.0
+node-fetch/1.0 (+https://github.com/bitinn/node-fetch)
+HeadlessChrome
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome
+Go-http-client/1.1 kube-controller-manager
+aws-sdk-go/1.48.0
+aws-sdk-go-v2/1.24.0
+aws-sdk-java/1.12.600
+Boto3/1.34.0
+Botocore/1.34.0
+aws-cli/2.15.0
+google-api-go-client/0.5
+gcloud/457.0.0
+AppInsights
+azsdk-go-armresources
+azsdk-python
+Azure-SDK-For-Python
+Azure-CLI/2.55.0
+HealthCheck/1.0
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; robots.txt; +https://openai.com/searchbot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-AdsBot/1.0; +https://openai.com/adsbot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.1; +https://openai.com/gptbot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-SearchBot/1.0; +Claude-SearchBot@anthropic.com)
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-Agent/1.0) Chrome/154.0.0.0 Safari/537.36
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/W.X.Y.Z Safari/537.36
+Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+Googlebot/2.1 (+http://www.google.com/bot.html)
+Googlebot-Image/1.0
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/W.X.Y.Z Safari/537.36
+Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+Mozilla/5.0 (compatible; adidxbot/2.0; +http://www.bing.com/bingbot.htm)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MicrosoftPreview/2.0; +https://aka.ms/MicrosoftPreview) Chrome/W.X.Y.Z Safari/537.36
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; MicrosoftPreview/2.0; +https://aka.ms/MicrosoftPreview)
+facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)
+facebookexternalhit/1.1
+meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)
+meta-externalagent/1.1
+WhatsApp/2.22.20.72 A
+WhatsApp/2.22.19.78 I
+WhatsApp/2.2236.3 N
+2ip bot/1.1 (+https://2ip.io/bot/)
+AI2Bot
+AbodaDex/1.0 (https://aboda.com.br; contato@aboda.com.br) python-httpx
+AdsBot-Google (+http://www.google.com/adsbot.html)
+Agency-WordPress-Version-Audit/1.0 (passive GET only)
+Amazonbot
+Amzn-User
+Apache-HttpClient/4.5.13
+ApcosysBot/1.0 (+https://apcosys.net)
+AppWatchBot/0.1 (+https://appwatch.ai/bot)
+Applebot
+Applebot-Extended
+AquaraBot/1.0 (+https://aquara.ai)
+ArkStellaBot/0.1
+Arquivo-web-crawler (compatible; heritrix/3.4.0-20200304 +https://arquivo.pt/faq-crawling)
+BarrigazBot/2.0 (+https://barrigaz.com/bot; abuse@barrigaz.com)
+BigCrawl/0.1 (public website catalog)
+BlueYouBot/1.0 (+https://blueyou.com.br)
+BrightEdge Crawler/1.0 (crawler@brightedge.com)
+Bun/1.4.2
+Bytespider
+CCBot
+CCBot/2.0 (https://commoncrawl.org/faq/)
+ChatGPT-User
+ChatGPT-User/1.0
+CheckMarkNetwork/1.0 (+http://www.checkmarknetwork.com/spider.html)
+Chrome Privacy Preserving Prefetch Proxy
+ChromeStats-DomainHealth/1.0 (+https://chrome-stats.com/)
+Claude-User
+Claude-User (claude-code/2.1.197; +https://support.anthropic.com/)
+ClaudeBot
+Clearbit Logo API (https://clearbit.com)
+CloudflareBrowserRenderingCrawler/1.0
+ClueWeb-Crawler/1.0 (+https://boston.lti.cs.cmu.edu/CMU-ClueWeb-Crawler/; mailto:cmu-clueweb-crawler@andrew.cmu.edu)
+CombrWPRocketChecker/1.0
+CombrWordPressSitemapChecker/1.0
+ContactXBot/1.0 (+https://example.com/bot)
+CosmosDomainHealthProbe/1.0
+CuteStat (+https://www.cutestat.com/bot)
+DNSExplorer-Check/1.0
+Dart/3.10 (dart:io)
+DataPylonBot/0.1 (+https://datapylon.com/bot)
+Dealroom-website-check/1.0
+DefaultLangchainUserAgent
+DistillCrawler/1.0 (+https://distill.com)
+DittaBot/0.1 (+https://lappy.tail0170e0.ts.net:8443/bot)
+DnBCrawler-Analytics
+DocsDatasetCrawler/1.0 (+mailto:pavel9860@gmail.com)
+DomainAvailabilityPilot/1.0 (homepage availability measurement)
+DomainPreFlightCheck/1.0
+DomainStatsBot/1.0 (https://domainstats.com/pages/our-bot)
+DuckAssistBot/1.1 (https://duckduckgo.com/duckassistbot)
+DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)
+DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html)
+EYEWORLD-Python-Research/0.3
+EmailingPlatformBot/1.0 (+brand-check)
+Embarcadero URI Client/1.0
+EvidenChainLeadBot/1.0 (+prospeccao B2B; contato@evidenchain.com.br) Mozilla/5.0 (compatible)
+ExaFreshnessEval/1.0 (+https://exa.ai; search evaluation, one fetch per page)
+ExaSearchBot-Images
+F5-WebsiteHealthCheck/1.0
+FacturDirectoryBot/1.0 (+https://data.facturmfg.com/)
+Faraday v1.10.6
+FicharioBot/1.0 (+https://cnpj.genesisinnovation.io/bot; verificacao de site no ar)
+FindFiles.net/1.0 (compatible; +https://findfiles.net/bot)
+FinderpediaBot/1.0 (+https://finderpedia.com/bot)
+FirmableBot/1.0 (domain-check)
+GF1-Public-Source-Link-Check/1.0
+GitHubCopilotRuntime-WebFetch
+GlassWorksSiteCheck/1.0 (+https://byglasslabs.io/crawler-info)
+GoldiBot/0.1 (zlati@meatborsa.com)
+Google-Extended/1.0
+Google-Lens
+Google-NotebookLM
+Google-Safety
+Google-adstxt
+GoogleAgent-URLContext
+GoogleOther
+GoogleOther-Image/1.0
+GuzzleHttp/7
+HW4-Crawler/1.0 (course project crawler)
+HanaleiBot runid=beta-stage-integration-test
+Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity
+HiWolfsBot/1.0 (+https://hiwolfs.com; careers-page indexer)
+HorusBot/0.1 (prospeccao B2B; +https://youaresafe.com.br)
+HostRadarBot/1.0 (+https://hostradar.com.br/metodologia)
+IABot/2.0 (+https://meta.wikimedia.org/wiki/InternetArchiveBot/FAQ_for_sysadmins) (Checking if link from Wikipedia is broken and needs removal)
+IcaroBot/1.0 (+coleta de contato publicado pela propria empresa)
+Iframely/1.3.1 (+https://iframely.com/docs/about)
+Iframely/1.3.1 (+https://iframely.com/docs/about) Atlassian
+Iframely/1.3.1 (+https://iframely.com/docs/about) Canva
+IncorpCycleSourceMonitor/1.0 (+https://www.incorpcycle.com/)
+IsonSearchBot/1.0-sitemap (+https://search.isonai.com/bot)
+Java-http-client/25.0.4.1
+Java/1.8.0_221
+Jobiglo-Bot/1.0 (+https://jobiglo.com/bot)
+KauaiBot runid=dev-test
+KessyBot/0.1 (+https://kessy.ai/bot)
+KosoBot/1.0 (+https://koso.ai/bot)
+LatSouthBot/1.0 (+https://latsouth.com/bot/; hello@latsouth.com)
+Layer7-SecureSpan-Gateway/v11.1.00-b17707
+LeadHandyBot/0.1 (+https://leadhandy.io)
+LeadOceanBot/1.0 (+https://leadocean.io/bot)
+LeesteeBot/1.0 (+https://leestee.com/bot)
+LeionDomainHealth/1.0 (+https://leion.ai/)
+LiberatoriBot/1.0 (+https://liberatori.eu/bot)
+LinkedInBot/1.0 (compatible; Mozilla/5.0; Apache-HttpClient +http://www.linkedin.com)
+LinkupBot/1.0 (LinkupBot for web indexing; https://linkup.so/bot; bot@linkup.so)
+LogoOnMoonBot/1.0 (+https://logoonmoon.example/bot; company directory, homepage only)
+LuasaiPublicv2LogoHealth/1.0 (+https://luasai.com; read-only audit)
+MagnificentEmploymentBot/0.1 (+https://github.com/magnificent-employment; contact=ops@example.com)
+MapTheNetBot/1.0 (+https://www.mapthenet.org/bot)
+MarketResearchBot/1.0
+Mediatoolkitbot (complaints@mediatoolkit.com)
+Meta-ExternalAgent
+Meta-ExternalFetcher
+MiIABot/0.1 (+https://github.com/mi-ia/crawler; personal research crawler; respects robots.txt)
+MiIABot/0.1 (+robots.txt check for a research language model)
+MilhaoMajestosoBot/0.1 (academic web graph research; artur.spadoni@unesp.br)
+MistralBot/1.0
+MochiImageCrawler/0.1
+MonitorPessoalVagas/3.1
+Mozilla/5.0 (FrontApp.com ImageProxy) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/72.0.3626.53 Safari/537.36
+Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)
+Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36 Chrome-Lighthouse
+Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; https://zhanzhang.toutiao.com/)
+Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)
+Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)
+Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36 PTST/261109.195727
+Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36 PTST/261109.195727
+Mozilla/5.0 (Linux; Android 9; Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.120 Mobile Safari/537.36 (compatible; PetalBot; +https://aspiegel.com/petalbot)
+Mozilla/5.0 (Linux; U; Android 4.1; en-US) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30 (compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot)
+Mozilla/5.0 (Linux;u;Android 4.2.2;zh-cn;) AppleWebKit/534.46 (KHTML,like Gecko) Version/5.1 Mobile Safari/10600.6.3 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.6778.33 Safari/537.36
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:137.0) Gecko/20100101 Firefox/137.0 SPGlobalWebBot/1.0 (+https://spglobal.com/bot; id=wq922)
+Mozilla/5.0 (Windows NT 5.1; rv:11.0) Gecko Firefox/11.0 (via ggpht.com GoogleImageProxy)
+Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0 Safari/537.36 (compatible; MinakiBot/0.1; +mailto:support@minakilabs.com)
+Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/120.0.6099.28 Safari/537.36
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/157.0.0.0 Safari/537.36 PTST/261109.195727
+Mozilla/5.0 (X11; Linux x86_64; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.88 Safari/537.36
+Mozilla/5.0 (census)
+Mozilla/5.0 (compatible; AMLE-SiteCheck/1.0; +https://saoulimohamed.com/bot/)
+Mozilla/5.0 (compatible; AdkernelTopicCrawler/1.0; +http://adkernel.com/robot/)
+Mozilla/5.0 (compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot)
+Mozilla/5.0 (compatible; AmwajDataBot/1.0; +https://amwaj-data.sites.tab.bot) respects robots.txt
+Mozilla/5.0 (compatible; AonsightMetaBot/1.0; +https://aonsight.com/bot)
+Mozilla/5.0 (compatible; AtlasBot/0.1)
+Mozilla/5.0 (compatible; AtlasBot/1.0; +https://atlas.acinformatica.com.br)
+Mozilla/5.0 (compatible; AtlasFinanceBot/1.0; +https://atlasfinance.global) (variant; SupabaseEdgeRuntime/1.77.8; ref=juofszxgnskpdlrxsnlg)
+Mozilla/5.0 (compatible; AwarioBot/1.0; +https://awario.com/bots.html)
+Mozilla/5.0 (compatible; BPolloBot/0.1; +https://bpollo.com.br/bot)
+Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)
+Mozilla/5.0 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)
+Mozilla/5.0 (compatible; BangerLeadScan/1.0; +https://bangermail.com/)
+Mozilla/5.0 (compatible; Barkrowler/0.9; +https://babbar.tech/crawler)
+Mozilla/5.0 (compatible; BertinaBot/1.0; +https://search.bertina.ir/bot)
+Mozilla/5.0 (compatible; BitMoversBot/1.0; +https://bitmovers.co.uk/crawler/bron3plq)
+Mozilla/5.0 (compatible; BomboraBot/1.0; +http://www.bombora.com/bot)
+Mozilla/5.0 (compatible; Brandfetch preflight; +https://brandfetch.com)
+Mozilla/5.0 (compatible; Bravebot/1.0; +https://brave.com/search/)
+Mozilla/5.0 (compatible; BuscaTelhado/1.0; link preview)
+Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/)
+Mozilla/5.0 (compatible; Bytespider; https://zhanzhang.toutiao.com/) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.0.0 Safari/537.36
+Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com) AppleWebKit/537.36
+Mozilla/5.0 (compatible; CIABot/1.0)
+Mozilla/5.0 (compatible; CaptarioBot/0.1; +https://captario.com.br/como-apuramos)
+Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)
+Mozilla/5.0 (compatible; ChatGLM-Spider/1.0; +https://zhipuai.cn/)
+Mozilla/5.0 (compatible; CirtroxBot/0.2; +https://www.cirtrox.com.br/cirtroxbot)
+Mozilla/5.0 (compatible; ClaudeBot/1.0; +claudebot@anthropic.com)
+Mozilla/5.0 (compatible; CreditGuideLogoFetcher/1.0; +mailto:dfelix@creditguide.com.br)
+Mozilla/5.0 (compatible; CrolBot/0.1; +https://cloro.dev)
+Mozilla/5.0 (compatible; DataFairBot/1.0)
+Mozilla/5.0 (compatible; DataForSeoBot/1.0; +https://dataforseo.com/dataforseo-bot)
+Mozilla/5.0 (compatible; DataInsideBot/1.0; +https://datainside.ai/crawler; hello@datainside.ai)
+Mozilla/5.0 (compatible; Dataprovider.com)
+Mozilla/5.0 (compatible; DeepSeekBot/1.0; +https://www.deepseek.com/)
+Mozilla/5.0 (compatible; DeepSeekBot/1.0; +https://www.deepseek.com/bot)
+Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)
+Mozilla/5.0 (compatible; DomainDirectoryCheck/1.0)
+Mozilla/5.0 (compatible; DomainScope/1.0; legal notice check; +https://domainscope.scrapetheworld.org)
+Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)
+Mozilla/5.0 (compatible; ElevenlabsCrawler/1.0; +https://elevenlabs.io/docs/bots)
+Mozilla/5.0 (compatible; EmailSorterBot/3.0)
+Mozilla/5.0 (compatible; EveryTabBot/1.0; +https://everytab.site/bot.html)
+Mozilla/5.0 (compatible; ExaBot/1.0; +https://exa.ai/bot)
+Mozilla/5.0 (compatible; ExaSearchBot/1.0; +https://crawler.exa.ai/)
+Mozilla/5.0 (compatible; ExaUser/1.0; +https://crawler.exa.ai/exauser)
+Mozilla/5.0 (compatible; ExaUser/1.0; +https://exauser.crawler.exa.ai)
+Mozilla/5.0 (compatible; FindgBot/1.0; +https://khojbee.com/bot)
+Mozilla/5.0 (compatible; FintechCenterBot/1.0; +https://fintechcenter.co)
+Mozilla/5.0 (compatible; FintechCenterLogoCheck/1.0)
+Mozilla/5.0 (compatible; FokalsBot/1.0; +https://www.fokals.com/bot)
+Mozilla/5.0 (compatible; FontScanBot/2.0; +https://fontscan.net/fontscanbot; abuse@fontscan.net)
+Mozilla/5.0 (compatible; GlassDollarWWWIndexer/1.0; +https://www.angeldata.eu/bot)
+Mozilla/5.0 (compatible; Google-Apps-Script; beanserver; +https://script.google.com; id: UAEmdDd8HXrlbN7lQEuM-fNbO2YtE0eIZH9o)
+Mozilla/5.0 (compatible; Google-CloudVertexBot; +https://cloud.google.com/vertex-ai-bot)
+Mozilla/5.0 (compatible; GrokBot/1.0; +https://x.ai/)
+Mozilla/5.0 (compatible; HaloBot/1.0)
+Mozilla/5.0 (compatible; HiveCrawl-Profile/1.0; +https://github.com/savor3/hivecrawl)
+Mozilla/5.0 (compatible; HubSpot Crawler; HubSpot Domain check; +https://www.hubspot.com)
+Mozilla/5.0 (compatible; Hunyuan/1.0; +https://hunyuan.tencent.com/)
+Mozilla/5.0 (compatible; IndexAgenticBot/1.0; +https://indexagentic.app)
+Mozilla/5.0 (compatible; InternetData.io/1.0; +https://internetdata.io/scan)
+Mozilla/5.0 (compatible; InternetMeasurement/1.0; +https://internet-measurement.com/)
+Mozilla/5.0 (compatible; JobBoardBot/0.1)
+Mozilla/5.0 (compatible; KakaoBot/1.0; +https://cs.kakao.com/helps_html/1073213012)
+Mozilla/5.0 (compatible; KakaoBot/1.0; +https://developers.kakao.com/bot)
+Mozilla/5.0 (compatible; Kimi-SearchBot/1.0; +https://kimi.ai/)
+Mozilla/5.0 (compatible; KimiBot/1.0; +https://kimi.ai/)
+Mozilla/5.0 (compatible; KirafinBot/1.0)
+Mozilla/5.0 (compatible; LAHubSpotAddons/1.0; +https://lahs.laai.dev)
+Mozilla/5.0 (compatible; LeadResearchBot/1.0)
+Mozilla/5.0 (compatible; LeadResearchBot/1.0; +https://example.local/research)
+Mozilla/5.0 (compatible; LuasaiBot/1.0; +https://luasai.com)
+Mozilla/5.0 (compatible; LunellaBot/1.0)
+Mozilla/5.0 (compatible; MatchboxBot/1.0)
+Mozilla/5.0 (compatible; Meta-ExternalAgent/1.0; +https://developers.facebook.com/docs/sharing/webmasters/crawler)
+Mozilla/5.0 (compatible; Meta-ExternalFetcher/1.0; +https://developers.facebook.com/docs/sharing/webmasters/crawler)
+Mozilla/5.0 (compatible; Meta-WebIndexer/1.0; +https://developers.facebook.com/docs/sharing/webmasters/crawler)
+Mozilla/5.0 (compatible; MevioBot/1.0)
+Mozilla/5.0 (compatible; Microsoft365Copilot-TenantLogo/1.0)
+Mozilla/5.0 (compatible; MixRankBot; crawler@mixrank.com)
+Mozilla/5.0 (compatible; MomentLeadsBot/1.0; +mailto:abuse@moment-leads.com) AppleWebKit/537.36
+Mozilla/5.0 (compatible; MoonshotBot/1.0; +https://kimi.ai/)
+Mozilla/5.0 (compatible; NetcraftSurveyAgent/1.0; +info@netcraft.com)
+Mozilla/5.0 (compatible; NucleusCrawler/1.0; investor profiles; +j@gmail.com)
+Mozilla/5.0 (compatible; NucleusInvestorBot/1.0; investor portfolios; +j@gmail.com)
+Mozilla/5.0 (compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot)
+Mozilla/5.0 (compatible; Orbbot/1.1;)
+Mozilla/5.0 (compatible; PeretBot/1.0; +https://www.peret.ai)
+Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)
+Mozilla/5.0 (compatible; PetalBot; +https://webmaster.petalsearch.com/site/petalbot)
+Mozilla/5.0 (compatible; PopcornSiteCheck/1.0; +https://ppcn.co.jp/)
+Mozilla/5.0 (compatible; ProspectaBot/1.0)
+Mozilla/5.0 (compatible; ProspectorBot/0.1; +contato)
+Mozilla/5.0 (compatible; QlyzeBot/1.0; +https://app.qlyze.io/bot)
+Mozilla/5.0 (compatible; Qwantbot/1.0; +https://help.qwant.com/bot/)
+Mozilla/5.0 (compatible; Qwenbot/1.0; +https://qwen.alibaba.com/)
+Mozilla/5.0 (compatible; ReikoBot/1.0; +https://reikosoftware.com.br)
+Mozilla/5.0 (compatible; ResearchBot/1.0)
+Mozilla/5.0 (compatible; RevicBot/1.0)
+Mozilla/5.0 (compatible; SERankingBacklinksBot/1.0; +https://seranking.com/backlinks-crawler)
+Mozilla/5.0 (compatible; SOCRadarICP/1.0)
+Mozilla/5.0 (compatible; SearchScoreBot/1.0; +https://searchscore.io/bot/)
+Mozilla/5.0 (compatible; SeekportBot; +https://bot.seekport.com)
+Mozilla/5.0 (compatible; SemrushBot-SI/0.97; +http://www.semrush.com/bot.html)
+Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+Mozilla/5.0 (compatible; SemrushBot; +http://www.semrush.com/bot.html)
+Mozilla/5.0 (compatible; SendoriaBot/1.0; +https://sendoria.com.br)
+Mozilla/5.0 (compatible; SenseverShopScanner/1.0; +https://sensever.com)
+Mozilla/5.0 (compatible; SeznamBot/4.0; +http://fulltext.sblog.cz/)
+Mozilla/5.0 (compatible; SeznamBot/4.0; +https://o-seznam.cz/napoveda/vyhledavani/en/seznambot-crawler/)
+Mozilla/5.0 (compatible; ShadowIntelligenceBot/1.0)
+Mozilla/5.0 (compatible; SiteAuditBot/0.97; +http://www.semrush.com/bot.html)
+Mozilla/5.0 (compatible; SocialPushBot/1.0; +https://socialpush.com/bot)
+Mozilla/5.0 (compatible; SplitClubBot/1.0; +https://splitclubapp.com)
+Mozilla/5.0 (compatible; StarianEnrichBot/1.0)
+Mozilla/5.0 (compatible; StophyBot/1.0; +https://stophy.dev)
+Mozilla/5.0 (compatible; SumbleBot/1.0; +https://sumble.com/bot)
+Mozilla/5.0 (compatible; SylisionBot/1.0; +https://www.sylision.com)
+Mozilla/5.0 (compatible; TechLeadsBot/1.0; +https://techleads.fyi/bot)
+Mozilla/5.0 (compatible; TernCrawler/1.0)
+Mozilla/5.0 (compatible; TriumviryResearchBot/0.1; +mailto:michael@triumviry.com)
+Mozilla/5.0 (compatible; UITResearchBot/1.0; +mailto:trannguyennhatminh435@gmail.com)
+Mozilla/5.0 (compatible; UMIBot/1.0; +https://umi.outreachminer.app/bot)
+Mozilla/5.0 (compatible; UmbrellaCheck/1.0)
+Mozilla/5.0 (compatible; UnionBot/1.0; +https://unionmatching.com)
+Mozilla/5.0 (compatible; ValtixDirectoryCheck/1.0; +https://valtix.pt)
+Mozilla/5.0 (compatible; VelenPublicWebCrawler/1.0; +https://velen.io)
+Mozilla/5.0 (compatible; VeskonBot/1.0; +https://veskon.com/bot)
+Mozilla/5.0 (compatible; VfiqueSiteCheck/1.0)
+Mozilla/5.0 (compatible; VydarEASM/1.0; +https://zenox.ai/easm-scanner)
+Mozilla/5.0 (compatible; WPWatchBot/0.1; +https://example.com/bot)
+Mozilla/5.0 (compatible; WSA-SiteCheck/1.0; homepage check)
+Mozilla/5.0 (compatible; WebCrawler/1.0)
+Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)
+Mozilla/5.0 (compatible; WordPressPostChecker/1.0)
+Mozilla/5.0 (compatible; WordVis/0.1; WordPress ecosystem research)
+Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots)
+Mozilla/5.0 (compatible; YandexImages/3.0; +http://yandex.com/bots)
+Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)
+Mozilla/5.0 (compatible; YouBot/1.0; +https://you.com/bot)
+Mozilla/5.0 (compatible; archive.org_bot +http://archive.org/details/archive.org_bot) Zeno/810944a warc/v0.8.103
+Mozilla/5.0 (compatible; brazil-funds-monitor)
+Mozilla/5.0 (compatible; ce-enrich-redirect-check/1.0)
+Mozilla/5.0 (compatible; cl0q-crawler/1.0; +https://cl0q.com/bot)
+Mozilla/5.0 (compatible; coccocbot-image/1.0; +http://help.coccoc.com/searchengine)
+Mozilla/5.0 (compatible; coccocbot-web/1.0; +http://help.coccoc.com/searchengine)
+Mozilla/5.0 (compatible; cohere-ai; +https://cohere.com/crawler)
+Mozilla/5.0 (compatible; company-profile-source-check/1.0)
+Mozilla/5.0 (compatible; crawler)
+Mozilla/5.0 (compatible; crawler/1.0)
+Mozilla/5.0 (compatible; digitalshadowsbot/1.0; +http://www.digitalshadows.com/bot/
+Mozilla/5.0 (compatible; domain-list-check/1.0)
+Mozilla/5.0 (compatible; domains-distillery/1.0; +https://crawler.validus.ai)
+Mozilla/5.0 (compatible; domainscan/1.0; +research)
+Mozilla/5.0 (compatible; dwnupd/1.0; +https://example.com/bot)
+Mozilla/5.0 (compatible; ev-crawler/1.0; +https://headline.com/web-crawler)
+Mozilla/5.0 (compatible; fresh-domain-watch/1.0; +mailto:crawler-optout-5e43b4@fldubai.com; opt-out: email UNSUB CRAWLER yourdomain.com)
+Mozilla/5.0 (compatible; ibou-search/2.0; +https://ibou.com/crawlers.html)
+Mozilla/5.0 (compatible; idxbot/0.1; +mailto:frame_arcade.0y@icloud.com)
+Mozilla/5.0 (compatible; img-dataset-fetcher/1.0)
+Mozilla/5.0 (compatible; internal-domain-check/1.0)
+Mozilla/5.0 (compatible; job-alert-bot/1.0)
+Mozilla/5.0 (compatible; nlcrawl/0.1.0)
+Mozilla/5.0 (compatible; obt-website-check/0.1)
+Mozilla/5.0 (compatible; opr-crawler/0.1.0; +mailto:alykhan@simbasystems.com)
+Mozilla/5.0 (compatible; pplx-trust-judge/1.0; +https://www.perplexity.ai/)
+Mozilla/5.0 (compatible; research-bot/1.0)
+Mozilla/5.0 (compatible; webXtrendBot/1.1; +https://webxtrend.com/crawler)
+Mozilla/5.0 (compatible; webatlabot/1.0; +https://webatla.com/bot; abuse@webatla.com)
+Mozilla/5.0 (compatible; wpbot/1.4; +https://forms.gle/ajBaxygz9jSR8p8G9)
+Mozilla/5.0 (compatible; xAI-SearchBot/1.0; +https://x.ai)
+Mozilla/5.0 (compatible; xAI/1.0; +https://x.ai/bot)
+Mozilla/5.0 (compatible;PetalBot;+https://webmaster.petalsearch.com/site/petalbot)
+Mozilla/5.0 (correctness-judge prefetch)
+Mozilla/5.0 (fraud-detection website check)
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Mobile/15E148 YisouSpider/5.0 Safari/604.1
+Mozilla/5.0 (keys-so-bot)
+Mozilla/5.0 (source recheck; research)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.86 Safari/537.36 BitSightBot/1.0
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; AzureAI-SearchBot/1.0;
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OpenCode-User/1.0; +https://opencode.ai
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; SEOJuice-SearchBot/1.0; +https://seojuice.io/bot
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ShapBot/0.1.0
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ShapBot/0.1.0; +https://parallel.ai/parallel-web-systems-bots
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ABEvalBot/0.1) Version/11.1.2 Safari/605.1.15
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/119.0.6045.214 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Aranet-SearchBot/1.0; +https://aranet.ai/bot) Chrome/131.0.0.0 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Bravebot/1.0; +https://search.brave.com/help/brave-search-crawler) Chrome/W.X.Y.Z Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.3; +https://openai.com/gptbot)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Gemini-Deep-Research; +https://gemini.google/overview/deep-research/) Chrome/135.0.0.0 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GoogleOther) Chrome/153.0.8010.52 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; HubSpot Crawler; +https://www.hubspot.com) Chrome/131.0.0.0 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Keenable-User/1.0; +https://keenable.ai/bot)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Reflectionbot/1.0; +https://reflection.ai/bot) Chrome/151.0.0.0 Safari/537.36
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; YouBot/1.0; +https://docs.you.com/youbot; env:prod) Chrome/142.0.0.0 Safari/537.36
+Mozilla/5.0+(compatible; SOCRadar Uptime Checker/2.0; https://socradar.io/)
+NFA-SiteCheck/1.0 (+mailto:wade.collier@agentmail.to)
+NVBot
+NetAPI/1.1 (+https://netapi.com/bot.html)
+NoryoLogoDiscoveryBot/1.0 (+https://noryo.app/bot)
+NteniBot/1.0 (+https://nteni.com/bot)
+OneBankRFPMonitor/1.0
+OnePlatt-LinkPreview/1.0
+Overture-Maps-LinkChecker/1.0 (+https://overturemaps.org)
+PADomainCrawler/1.0 (independent homepage research crawler; respects robots.txt)
+PHP/6.2.43
+PactMeshBot/1.0 (+https://bot.pactmesh.net; crawler@pactmesh.net)
+Pandalytics/2.0 (+https://domainsbot.com/network-crawler-pandalytics-kdc68dhsbd/)
+PanguBot
+PenduloBot/1.0 (+https://pendulo.hipnoticus.com.br/bot)
+Perplexity-User
+PerplexityBot
+Photon/1.0
+PipericBot/1.0 (+https://piperic.com/bot)
+PlayStore-Google
+PostHogImageFetcherBot/1.0 (+https://posthog.com/docs/ai-research/image-fetcher-bot)
+PoweredByBot/1.0 (+https://poweredby.keywordseverywhere.com/bot)
+Python/3.10 aiohttp/3.10.0
+RSSingBot (http://www.rssing.com)
+RankingsAtlasBot/0.1 (research crawler; one homepage per site; honours robots.txt)
+RecifesBot/1.0 (+https://recifes.net/recifesbot)
+RecordedFuture Global Inventory Crawler
+Reveno-LeadIA-bot/1.0 (+https://leadia.reveno.com.br/remover-meus-dados)
+RevenueResearchBot/1.0 (company evidence research)
+RevicBot/1.0 (+https://revic.ai)
+RiverBot/1.0 (+https://river.ai/bot)
+Ruby
+SEMrushBot
+Sansanbot-Organization/0.1 (+https://jp.corp-sansan.com/dsoc/)
+Scrapy/2.15.2 (+https://scrapy.org)
+Screaming Frog SEO Spider/20.2
+SeltzSitemapFetcher/1.0
+SeobilityBot (SEO Tool; https://www.seobility.net/sites/bot.html)
+ShopContactCrawler/0.1
+SiteExistenceChecker/1.0
+Slackbot 1.0 (+https://api.slack.com/robots)
+Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)
+SofyaBot/1.0 (+https://sofya.co/bot)
+Sogou Pic Spider/3.0(+http://www.sogou.com/docs/help/webmasters.htm#07)
+Sogou web spider/4.0
+Sogou web spider/4.0(+http://www.sogou.com/docs/help/webmasters.htm#07)
+SonarEngineBot/1.0 (+https://sonarengine.com.br)
+SparkCareersBot/1.0 (+https://risepointcareers.com/bot)
+SparkleBot/1.0 (+https://sparkle.io/bot)
+SperidLabsResearchCrawler/1.0 (+https://speridlabs.com/crawler; research use; contact li@speridlabs.com)
+StackMarketResearchBot/1.0 (+https://stackmarket.io/about; recruitment-tech market research; contact: research@stackmarket.io)
+StoqlabBot/0.1 (+https://stoqlab.com/bot)
+TLDWPBot/1.0 (+https://tldwp.com/about.php)
+TechnoUnion-HeaderWalker/1.1 (+https://www.allsourcedata.io/crawler; honors opt-out; headers-only)
+TipaltiIndustryResearchBot/0.1 (+internal SDR research tool)
+TradeDataBot/1.0 (+https://tradedata.io/bot; legal@tradedata.io)
+TradeMapLinkCheck/1.0 (+https://trademap.com.br)
+TrustVendor-liveness-check/0.1
+Turnitin (https://bit.ly/2UvnfoQ)
+URL Status Filter/1.1.8 (+authorized availability check)
+URLBuilder/2.0 (research crawler; set a contact address here)
+UmaiBot/1.0 (+https://umai.entelijan.com/methodology)
+VeltimaBot/0.1 (+https://veltima.app/bot)
+WebArchiveResearch/0.1 (TUHH research project; contact: christoph.ihl@tuhh.de)
+WebSubCapabilityChecker/1.0 (+https://example.com/bot-info)
+WebsiteAvailabilityCheck/1.0
+WhatsApp/2.23.20.0
+WhatsApp/2.2639.100 W
+Who.is Bot
+WordPress-Origin-Classifier/1.0
+WordPress/5.4.1; https://czcampuseros.eu
+WordPress/5.4.1; https://thecomputerwarriors.com
+WordPress/6.4.3
+WordPress/7.0.7;
+WordPressSurveyBot/1.0 (university research; homepage only; contact: you@uni.example)
+Xenu Link Sleuth/1.3.8
+XtractBot/1.0 (+contact-address)
+Y!J-DLC/1.0 (https://support.yahoo-net.jp/PccSearch/s/article/H000007955)
+YTMeta-ImageBenchmark/0.1
+YaDirectFetcher
+YahooMailProxy; https://help.yahoo.com/kb/yahoo-mail-proxy-SLN28749.html
+YisouSpider
+YouBot
+ZBot/1.0 (+https://www.zordem.com.br)
+ZextrasCensus/1.0 (+censimento installato; +https://zextras.com)
+ZoominfoBot (zoominfobot at zoominfo dot com)
+ads-txt-crawler/1.0
+adsmap-crawler/0.1 (+https://example.invalid/adsmap-contact)
+agow-poi-robots-audit/1 (robots.txt-only rights audit, one fetch per host; contact pratyay@amazon.com)
+assetmon/1.0 (+asset census)
+bitdiscovery
+bottomlines-crawl/0.1 (+https://example.com/bots; contact=ops@example.com)
+ccrawl/1.0 (company cache; respects robots.txt; contact: ccrawl-9953c5e6@fldubai.com)
+ccrawl/1.0 (company cache; respects robots.txt; to stop crawling of your site, email ccrawl-e8b1dee7@fldubai.com with the subject: unsubscribe yourdomain.com)
+cnpjob-bot/1.0 (+https://cnpjob.com.br/docs#enriquecimento-web)
+commoncrawl-video-screen/1.0
+company-db-worker/0.1 (+https://businessmcp.com/bot)
+curl-proxy/1.0
+datakit-finepdfs-origin/1.0 (research crawler for publicly linked PDFs; honors robots.txt)
+domain-census/1.0 (research; one-request-per-domain)
+domain-monitor-veille/1.0
+domains-crawler/0.1 (+ads.txt survey; one request per domain)
+enviocv-bot/0.1 (+https://enviocv.com)
+ethicrawl/0.1 (Ethical crawler respecting robots and AI directives; https://ethicrawl.ai/crawler.html; contact@ethicrawl.ai)
+fnmkResearch/1.0 (+leitura de arquivo publico)
+fzjuelich-bot
+getleads-bot/1.0 (+https://getleads.lucasborges.dev.br/privacidade)
+hexide-ct-indexer/0.3.1 (+https://hexide.com; ct@hexide.com)
+hostio-bot/0.1 (+https://github.com/airyland/host.io; contact=i@mao.li)
+ktor-client
+meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)
+meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)
+mini-lake-crawler/1.0
+nameserver-checker-http-validator/1.0
+node
+omgilibot
+probe-image-size/7.4.0(+https://github.com/nodeca/probe-image-size)
+python-httpx/0.27.2
+python-httpx/0.28.1 (SumbleBot/1.0)
+python-httpx2/2.12.0
+qodercli/1.1.26 (+https://qoder.com)
+req/v3 (https://github.com/imroc/req)
+research-doc-fetcher/1.0 (non-commercial long-context document research)
+rolltheweb-crawler/2.2 (+https://rolltheweb.com/; homepage-only; obeys robots.txt)
+serpstatbot/2.1 (advanced backlink tracking bot; https://serpstatbot.com/; abuse@serpstatbot.com)
+tphotobot/0.1 (+https://crawler.estidraft.com/bot)
+undici
+url-pt-financeiro/1.0 (+https://docs.crawl4ai.com)
+viewsrc-bot/0.1 (+https://viewsrc.io/bot)
+willnorris/imageproxy
+Mozilla/5.0 (Linux; Android 16; SM-A566E Build/BP4A.251205.006) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.38 Mobile Safari/537.36 WA4A/2.26.44.90
+Instagram 451.0.0.53.80 Android (35/15; 300dpi; 720x1600; samsung; SM-A055M; a05m; mt6768; pt_BR; 1089931504)
+Mozilla/5.0 (Linux; Android 10; Redmi Note 8 Build/QKQ1.200114.002) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.34 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/586.0.0.52.53;IABMV/1;]
+Mozilla/5.0 (Linux; Android 13; SM-A032M Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/155.0.8059.43 Mobile Safari/537.36[FBAN/EMA;FBLC/pt_BR;FBAV/533.0.0.11.105;FBCX/modulariab;]
+Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/19H422 Safari/604.1 [FBAN/FBIOS;FBAV/586.0.0.62.72;FBBV/1106861720;FBDV/iPhone8,1;FBMD/iPhone;FBSN/iOS;FBSV/15.8.8;FBSS/2;FBID/phone;FBLC/pt_BR;FBOP/5;FBRV/1111578524;IABMV/1]
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [LinkedInApp]/9.32.4938
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0 Teams/26260.1717.5229.7049/49
+CitrixReceiver/26.7.1.4 Windows/10.0 (25H2 Build 26200.9711) SelfService/26.7.1.4 (Release) X1Class CWACapable
+CitrixReceiver/26.7.1.2 Windows/10.0 AuthManager/26.7.1.2 (Release) X1Class CWACapable CWA/26.7.1.2
+CitrixReceiver/26.7.1.2 Windows/10.0  X1Class CWACapable
+CITRIXRECEIVER
+Microsoft Office/16.0 (Windows NT 10.0; Microsoft Word 16.0.20527; Pro)
+Microsoft Office/16.0 (Windows NT 10.0; Microsoft Excel 16.0.20527; Pro)
+Microsoft Office/16.0 (Windows NT 10.0; Microsoft PowerPoint 16.0.20527; Pro)
+Microsoft Office/16.115
+Microsoft Office Protocol Discovery
+Microsoft Office Existence Discovery
+Microsoft Office Word 2014
+Microsoft Office Excel 2014
+Microsoft Office PowerPoint 2014
+Microsoft Office Outlook 2014 (16.0.20430) Windows NT 10.0
+Microsoft Office Word/2.115.1106 (iOS/27.0.1; Phone; pt-BR; AppStore; Apple/iPhone19,3)
+Microsoft Office Excel/2.115.1030 (iOS/27.0.1; Phone; pt-BR; AppStore; Apple/iPhone14,8)
+Microsoft Office PowerPoint/2.115.1106 (iOS/27.2; Phone; zh-CN; AppStore; Apple/iPhone17,2)
+Microsoft Office OneNote/16.115/261015 (iOS/26.6.2; Phone; en-US; AppStore; Apple/iPhone18,3)
+Microsoft Office OfficeMobile/2.115.1102 (iOS/27.2; Phone; pt-BR; AppStore; Apple/iPhone16,2)
+Microsoft Office Mobile/2.115.1102 (iOS/27.2; Phone; pt-BR; AppStore; Apple/iPhone16,2)
+Mozilla/4.0 (compatible; ms-office; MSOffice 16)
+Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 10.0; Win64; x64; Trident/7.0; Microsoft Outlook 16.0.4266; ms-office; MSOffice 16)
+Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 10.0; Win64; x64; Trident/7.0; Microsoft Outlook 16.0.20527)
+Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 10.0; Win64; x64; Trident/7.0; .NET4.0C; .NET4.0E; Microsoft Outlook 16.0.5569; ms-office; MSOffice 16)
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0 OneOutlook/1.2026.915.300
+Outlook/16.115.26110837 CFNetwork/3860.700.1 Darwin/25.6.0
+Outlook-Android/2.0
+OutlookMobileCloudService-Autodetect/1.0.0
+Mozilla/5.0 (Windows NT 6.1; WOW64) SkypeUriPreview Preview/0.5 skype-url-preview@microsoft.com
+eMClient/11.0.1389.0
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) eMClient/11.0.1389.0 Safari/537.36
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Thunderbird/160.0
+SmarterMail/9742
+com.tinyspeck.chatlyio/20.04.20 (iPhone; iOS 12.4; Scale/3.00)
+Jira/267.1.0.33202 CFNetwork/3860.700.2 Darwin/25.6.0
+Lark/8.2.18 (com.bytedance.ee.lark; build:898545702; iOS 27.0.1) Alamofire/8.2.18
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)  Mobile/15E148 wxwork/5.0.15 MicroMessenger/7.0.1 Language/zh ColorScheme/Light wwmver/3.26.511.377
+Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.80(0x1800503a) NetType/WIFI Language/zh_CN
+WeChatShareExtensionNew/8.0.80.34 CFNetwork/3860.700.2 Darwin/25.6.0
+QQMailApp/Harmony/7.1.9.867 13102665488083719 3f9206fdc727557607f8e3da40001621941e HUAWEI_VDE-AL10__26 (OpenHarmony-7.0.0.105;VDE-AL10 Build/HUAWEIVDE-AL10)
+Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.141 MailMasterPC/5.7.3.1018 (universal) Safari/537.36
+MailPlugin/Android/5.0.12.84257 Android HONOR BKQ-AN10 HONOR_BKQ-AN10__16&&##1 Dalvik/2.1.0 (Linux; U; Android 16; BKQ-AN10 Build/HONORBKQ-ANXX)
+SamsungPass (Android; Samsung Electronics)
+NetworkingExtension/8625.2.8.10.7 Network/6681.42.3 iOS/27.2
+com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8626.1.12.10.3 CFNetwork/3896.300.31 Darwin/27.3.0
+# Proofpoint — Protection Server (PPS) email filtering appliance, various release lines
+Proofpoint/8.17.4
+Proofpoint/8.18.0
+Proofpoint/8.18.2
+Proofpoint/8.18.4
+Proofpoint/8.20.0
+Proofpoint/8.21.0
+# Proofpoint TAP URL Defense — cloud URL-rewrite scanner (browser-style UA with Proofpoint tag)
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (Proofpoint; proofpoint.com)
+Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.85 Safari/537.36 (Proofpoint; proofpoint.com)
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36 (Proofpoint; proofpoint.com)
+# Proofpoint TAP URL Defense — URL decoder/rewrite service
+proofpoint_urldecoder/1.0
+# Proofpoint Essentials — SMB-tier URL scanner
+proofpoint_essentials_urldecoder/1.0
+# Proofpoint Emerging Threats (ET) Intelligence crawler (acquired)
+Proofpoint-ET-Intelligence/1.0
+# Proofpoint Threat Response (TRAP) auto-pull — confirmed string from TRIC mail integration
+Proofpoint Threat Response/64e31043/TRICMail (+https://www.proofpoint.com/us/products/threat-response) (ExchangeServicesClient/0.0.0.0)

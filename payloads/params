@@ -1,0 +1,16 @@
+isAdmin=true
+isAdmin=1
+admin=true
+admin=1
+role=admin
+role=administrator
+debug=true
+debug=1
+test=true
+internal=true
+bypass=true
+auth=admin
+access=all
+privilege=admin
+superuser=true
+authorized=true

@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Scan output / logs (generated at runtime)
+*.txt
+!requirements.txt
+*.log
+hits.sh
+curls.sh
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
